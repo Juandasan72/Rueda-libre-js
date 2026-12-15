@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rueda nocturna · Componentes</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+
+<body class="bg-crema text-azul-noche font-open-sans dark:bg-slate-950 dark:text-slate-100">
+
+    <header>
+        <div class="max-w-2xl mx-auto text-center px-6 pt-10">
+            <h1 class="text-4xl font-bold font-montserrat">Kit de componentes</h1>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BOTONES -->
+        <section class="px-6 py-10">
+            <div class="max-w-2xl mx-auto space-y-6">
+                <h2 class="text-2xl font-bold font-montserrat">Botones</h2>
+
+                <div class="flex flex-wrap gap-4">
+
+                    <!-- Botón principal -->
+                    <button type="button"
+                        class="rounded-lg border-2 border-transparent bg-verde-ruta px-6 py-3 font-semibold text-crema shadow-lg shadow-verde-ruta/30 transition hover:bg-verde-ruta/90 focus:outline-none focus:ring-2 focus:ring-verde-ruta focus:ring-offset-2 focus:ring-offset-crema dark:focus:ring-offset-slate-950">
+                        Principal
+                    </button>
+
+                    <!-- Botón secundario -->
+                    <button type="button"
+                        class="rounded-lg border-2 border-transparent bg-slate-200 px-6 py-3 font-semibold text-slate-900 shadow-lg shadow-black/10 transition hover:bg-slate-300 focus:outline-none focus:ring-2 focus:ring-slate-600 focus:ring-offset-2 focus:ring-offset-crema dark:bg-slate-700 dark:text-slate-100 dark:shadow-black/40 dark:hover:bg-slate-600 dark:focus:ring-slate-300 dark:focus:ring-offset-slate-950">
+                        Secundario
+                    </button>
+
+                    <!-- Botón contorno -->
+                    <button type="button"
+                        class="rounded-lg border-2 border-verde-ruta bg-transparent px-6 py-3 font-semibold text-verde-ruta dark:text-green-300 transition hover:bg-verde-ruta hover:text-crema focus:outline-none focus:ring-2 focus:ring-verde-ruta focus:ring-offset-2 focus:ring-offset-crema dark:focus:ring-offset-slate-950">
+                        Contorno
+                    </button>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TARJETAS -->
+        <section class="px-6 py-10">
+            <div class="max-w-2xl mx-auto space-y-6">
+                <h2 class="text-2xl font-bold font-montserrat">Tarjetas</h2>
+
+                <article
+                    class="space-y-4 rounded-lg border-2 border-verde-ruta/30 bg-white p-4 shadow-lg shadow-azul-noche/10 transition hover:border-verde-ruta hover:shadow-xl dark:border-crema/20 dark:bg-slate-900 dark:hover:border-amarillo-farol/50">
+
+                    <img class="w-full h-60 rounded-md object-cover"
+                        src="./img/luces_del_centro.png"
+                        alt="Referencia de ruta con luces, edificios de fondo, personas en bici y el metro de Medellín">
+
+                    <div class="space-y-4">
+
+                        <div class="space-y-2">
+                            <p
+                                class="inline-block rounded-md bg-verde-ruta/10 px-2 py-1 text-sm font-semibold text-verde-ruta dark:text-green-300">
+                                Nivel: fácil
+                            </p>
+
+                            <h3 class="text-2xl font-bold font-montserrat">
+                                Luces del centro
+                            </h3>
+                        </div>
+
+                        <!-- Listas de datos -->
+                        <dl class="flex flex-wrap gap-x-8 gap-y-4">
+
+                            <div>
+                                <dt class="text-sm text-slate-600 uppercase tracking-wider dark:text-slate-300">
+                                    Distancia:
+                                </dt>
+                                <dd class="text-lg font-semibold">10 kilómetros</dd>
+                            </div>
+
+                            <div>
+                                <dt class="text-sm text-slate-600 uppercase tracking-wider dark:text-slate-300">
+                                    Duración:
+                                </dt>
+                                <dd class="text-lg font-semibold">2 horas</dd>
+                            </div>
+
+                            <div>
+                                <dt class="text-sm text-slate-600 uppercase tracking-wider dark:text-slate-300">
+                                    Punto de encuentro:
+                                </dt>
+                                <dd class="text-lg font-semibold">Rueda Libre</dd>
+                            </div>
+
+                        </dl>
+
+                        <div
+                            class="flex flex-wrap gap-4 items-center justify-between border-t border-slate-300 pt-4 dark:border-slate-600">
+
+                            <!-- Precio y botón -->
+                            <p class="text-xl font-bold">Precio: $55.000</p>
+
+                            <a href="#inscripcion"
+                                class="inline-block rounded-lg border-2 border-transparent bg-verde-ruta px-6 py-3 font-semibold text-crema shadow-lg shadow-verde-ruta/30 transition hover:bg-verde-ruta/90 focus:outline-none focus:ring-2 focus:ring-verde-ruta focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-slate-900">
+                                Inscríbete
+                            </a>
+
+                        </div>
+                    </div>
+                </class=>
+            </div>
+        </section>
+
+
+        <!-- ALERTAS -->
+        <section class="px-6 py-10">
+            <div class="max-w-2xl mx-auto space-y-6">
+                <h2 class="text-2xl font-bold font-montserrat">Alertas</h2>
+
+                <div class="space-y-4">
+
+                    <!-- Información -->
+                    <div class="space-y-1 rounded-lg border-l-4 border-sky-500 bg-sky-100 p-4 dark:bg-sky-500/10">
+                        <p class="text-lg font-semibold text-sky-700 dark:text-sky-300">
+                            Horarios de salida
+                        </p>
+
+                        <p class="text-sm text-slate-700 dark:text-slate-300">
+                            Todas las rutas salen a las 7:00 p. m. desde la sede de Rueda Libre.
+                        </p>
+                    </div>
+
+                    <!-- Éxito -->
+                    <div class="space-y-1 rounded-lg border-l-4 border-green-500 bg-green-100 p-4 dark:bg-green-500/10"
+                        role="status">
+
+                        <p class="text-lg font-semibold text-green-700 dark:text-green-300">
+                            Inscripción confirmada
+                        </p>
+
+                        <p class="text-sm text-slate-700 dark:text-slate-300">
+                            Te enviamos los detalles de tu ruta al correo.
+                        </p>
+                    </div>
+
+                    <!-- Advertencia -->
+                    <div class="space-y-1 rounded-lg border-l-4 border-amber-500 bg-amber-100 p-4 dark:bg-amber-500/10">
+
+                        <p class="text-lg font-semibold text-amber-800 dark:text-amber-300">
+                            Cupos limitados
+                        </p>
+
+                        <p class="text-sm text-slate-700 dark:text-slate-300">
+                            Quedan pocos cupos para este jueves. Inscríbete pronto.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CAMPOS DE FORMULARIO -->
+        <section class="px-6 py-10">
+            <div class="max-w-2xl mx-auto space-y-6">
+                <h2 class="text-2xl font-bold font-montserrat">Campos formulario</h2>
+
+                <div class="space-y-6">
+
+                    <!-- Correo -->
+                    <div class="space-y-2">
+                        <label class="block text-sm font-medium" for="correo">
+                            Introduce tu correo
+                        </label>
+
+                        <input
+                            class="block w-full rounded-lg border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-500 transition focus:outline-none focus:ring-2 focus:ring-verde-ruta focus:ring-offset-2 focus:ring-offset-crema dark:border-slate-500 dark:bg-slate-900 dark:placeholder:text-slate-400 dark:focus:ring-offset-slate-950"
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            placeholder="tucorreo@.com"
+                            autocomplete="email"
+                            aria-describedby="correo-ayuda"
+                            required>
+
+                        <p class="text-sm text-slate-600 dark:text-slate-400" id="correo-ayuda">
+                            Te enviaremos la confirmación a este correo.
+                        </p>
+                    </div>
+
+                    <!-- Celular -->
+                    <div class="space-y-2">
+                        <label class="block text-sm font-medium" for="celular">
+                            Introduce tu número celular
+                        </label>
+
+                        <input
+                            class="block w-full rounded-lg border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-500 transition focus:outline-none focus:ring-2 focus:ring-verde-ruta focus:ring-offset-2 focus:ring-offset-crema dark:border-slate-500 dark:bg-slate-900 dark:placeholder:text-slate-400 dark:focus:ring-offset-slate-950"
+                            type="tel"
+                            id="celular"
+                            name="celular"
+                            placeholder="3174926530"
+                            autocomplete="tel"
+                            aria-describedby="celular-ayuda"
+                            required>
+
+                        <p class="text-sm text-slate-600 dark:text-slate-400" id="celular-ayuda">
+                            Solo para avisos el día de la ruta.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+</body>
+
+</html>
+```

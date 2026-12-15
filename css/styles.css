@@ -1,0 +1,451 @@
+/* =========================================================
+   1. VARIABLES
+   ========================================================= */
+:root {
+    /* Colores de la marca */
+    --verde-ruta: #1E7A4F;
+    --naranja-pedal: #F39A2B;
+    --azul-noche: #14213D;
+    --crema: #FAF6EF;
+    --gris-asfalto: #5B6470;
+    --blanco: #FFFFFF;
+
+    /* Tipografía */
+    --fuente-titulos: Montserrat, Arial, sans-serif;
+    --fuente-textos: "Open Sans", Arial, sans-serif;
+
+    /* Escala de espaciado */
+    --espaciado-xs: 0.25rem;
+    --espacio-s: 0.5rem;
+    --espacio-m: 1rem;
+    --espacio-l: 2rem;
+
+    /* Esquinas redondeadas */
+    --radio-s: 0.5rem;
+    --radio-m: 1rem;
+    --radio-l: 2rem;
+}
+
+
+/* =========================================================
+   2. BASE
+   ========================================================= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fuente-textos);
+    color: var(--azul-noche);
+    background-color: var(--crema);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--fuente-titulos);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+address {
+    font-style: normal;
+}
+
+
+/* =========================================================
+   3. ESTRUCTURA (encabezado y contenido principal)
+   ========================================================= */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--espacio-m);
+    padding: var(--espacio-m);
+    background-color: var(--azul-noche);
+    color: var(--blanco);
+}
+
+main {
+    max-width: 55rem;
+    margin: 0 auto;
+    padding: 0 var(--espacio-m);
+}
+
+.portada {
+    display: grid;
+    gap: var(--espacio-l);
+    align-items: center;
+    margin-top: var(--espacio-l);
+}
+
+.portada img {
+    width: 100%;
+    max-height: 26rem;
+    object-fit: cover;
+    border-radius: var(--radio-s);
+}
+
+.img-tarifas {
+    margin-top: var(--espacio-m);
+}
+
+
+/* =========================================================
+   4. NAVEGACIÓN
+   ========================================================= */
+#menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--espacio-m);
+}
+
+#menu a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* #menu .activo (1,1,0) le gana a #menu a (1,0,1) */
+#menu .activo {
+    color: var(--naranja-pedal);
+}
+
+#menu a:hover {
+    color: var(--naranja-pedal);
+}
+
+#menu a:focus {
+    outline: 2px solid var(--naranja-pedal);
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   5. COMPONENTES
+   ========================================================= */
+
+/* --- Botón (enlaces de acción y botón del formulario) --- */
+.boton {
+    display: inline-block;
+    background-color: var(--verde-ruta);
+    color: var(--blanco);
+    padding: var(--espacio-s);
+    border: 2px solid var(--gris-asfalto);
+    border-radius: var(--radio-l);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: var(--azul-noche);
+}
+
+.boton:focus {
+    outline: 2px solid var(--azul-noche); /*Grosor de la cuadricula de los botones al nevagar con shift*/
+    outline-offset: 2px; /*espacio entre el borde con el boton o contenido*/
+}
+
+/* Variante: botón centrado dentro de una tarjeta */
+.boton-centrado {
+    display: block;
+    max-width: 80%;
+    margin: var(--espacio-l) auto 0;
+    text-align: center;
+}
+
+/* --- Tarjetas de servicios y rutas --- */
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espacio-m);
+}
+
+.tarjeta {
+    flex: 1 1 15rem;
+    padding: var(--espacio-s);
+    border: 3px solid var(--gris-asfalto);
+    border-radius: var(--radio-l);
+    margin-bottom: var(--espacio-l);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 14rem;
+    object-fit: cover;
+    border-radius: var(--radio-s);
+}
+
+/* --- Tarjeta destacada (bicicletas eléctricas) --- */
+.tarjeta-destacada {
+    position: relative;
+    padding: var(--espacio-m);
+    border: 3px solid var(--gris-asfalto);
+    border-radius: var(--radio-l);
+}
+
+.tarjeta-destacada-contenido {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-l);
+}
+
+.tarjeta-destacada-contenido img {
+    border-radius: var(--radio-m);
+}
+
+.tarjeta-texto {
+    flex: 1;
+}
+
+/* --- Flota (se adapta sola con auto-fill, sin media query) --- */
+.flota {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: var(--espacio-m);
+}
+
+.tarjeta3 {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-m);
+    padding: var(--espacio-s);
+    border: 2px solid var(--gris-asfalto);
+    border-radius: var(--radio-m);
+}
+
+.tarjeta3 img {
+    width: 100%;
+    height: 14rem;
+    object-fit: cover;
+    border-radius: var(--radio-s);
+}
+
+.tarjeta3 h3,
+.tarjeta3 p {
+    margin: 0;
+}
+
+.boton3 {
+    align-self: flex-start;
+    margin: auto auto var(--espacio-s);
+}
+
+/* --- Etiqueta "Nuevo" --- */
+.etiqueta-nuevo {
+    position: absolute;
+    top: var(--espacio-m);
+    right: var(--espacio-m);
+    background-color: var(--verde-ruta);
+    color: var(--blanco);
+    border: 2px solid var(--gris-asfalto);
+    border-radius: var(--radio-m);
+    padding: 0.25rem 0.75rem;
+    font-weight: 600;
+}
+
+/* --- Botón flotante de WhatsApp --- */
+.boton-whatsapp {
+    position: fixed;
+    bottom: var(--espacio-s);
+    right: var(--espacio-s);
+    z-index: 10;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espacio-s);
+}
+
+.icono {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.texto-whatsApp{
+    display: none;
+}
+
+/* =========================================================
+   6. TABLAS
+   ========================================================= */
+
+/* La tabla se desliza dentro de su caja; la página nunca tiene scroll lateral */
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.865rem;
+}
+
+caption {
+    text-align: center;
+}
+
+th,
+td {
+    padding: var(--espaciado-xs);
+    border: 1px solid var(--gris-asfalto);
+    text-align: left;
+}
+
+thead th {
+    background-color: var(--azul-noche);
+    color: var(--blanco);
+}
+
+
+/* =========================================================
+   7. FORMULARIO
+   ========================================================= */
+fieldset {
+    margin-bottom: var(--espacio-l);
+    padding: var(--espacio-m);
+    border: 1px solid var(--gris-asfalto);
+    border-radius: var(--radio-s);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: var(--espacio-s);
+    border: 1px solid var(--gris-asfalto);
+    border-radius: 0.25rem;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--azul-noche);
+    outline-offset: 1px;
+}
+
+form .boton {
+    padding: var(--espacio-m) var(--espacio-l);
+}
+
+.formulario-campos {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-m);
+    margin-bottom: var(--espacio-m);
+}
+
+/* En columna no hace nada; en fila (tablet) cada campo toma la mitad */
+.campos {
+    flex: 1;
+}
+
+.campos-separados {
+    margin-bottom: var(--espacio-m);
+}
+
+
+/* =========================================================
+   8. PIE DE PÁGINA
+   ========================================================= */
+footer {
+    background-color: var(--azul-noche);
+    color: var(--blanco);
+    padding: var(--espacio-l) var(--espacio-m) 5rem;
+}
+
+.footer-contenido {
+    max-width: 55rem;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--espacio-m);
+}
+
+
+.footer-bloque {
+    flex: 1 1 12rem;
+}
+
+footer a {
+    color: var(--blanco);
+}
+
+footer h2 {
+    font-size: 1.125rem;
+    margin-top: 0;
+}
+
+footer dl,
+footer dd {
+    margin: 0;
+}
+
+footer dd {
+    margin-bottom: var(--espacio-m);
+}
+
+
+/* =========================================================
+   9. TABLET: desde 768 px
+   La base de arriba es la versión de celular.
+   Aquí solo va lo que cambia cuando hay más espacio.
+   ========================================================= */
+@media (min-width: 768px) {
+
+    /* Portada: texto y foto lado a lado */
+    .portada {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Servicios y rutas: siempre tres en fila, del mismo ancho */
+    .tarjeta {
+        flex: 1;
+    }
+
+    /* Tarjeta eléctrica: imagen y texto lado a lado */
+    .tarjeta-destacada-contenido {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .tarjeta-destacada-contenido img {
+        width: 50%;
+    }
+
+    /* Documento y celular en la misma fila */
+    .formulario-campos {
+        flex-direction: row;
+    }
+    .table{
+        font-size: 1rem;
+    }
+    .td,th{
+        padding: var(--espacio-s);
+    }
+    .texto-whatsApp{
+        display: inline;
+    }
+}
+
+/* Sin media query de escritorio: el max-width de main (55rem)
+   ya limita y centra el contenido en pantallas grandes. */
