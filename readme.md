@@ -96,17 +96,6 @@ La página principal puede abrirse utilizando Live Server en VS Code.
 
 Las capturas deben guardarse en la carpeta `capturas/` de la raíz del repositorio.
 
-
-![Landing Rueda Nocturna en escritorio](capturas/escritorio.png)
-
-![Landing Rueda Nocturna a 360 px](capturas/celular.png)
-
-
-![Landing Rueda Nocturna en modo oscuro](capturas/modo-oscuro.png)
-
-*Estas imágenes se mostrarán cuando los archivos se guarden y se suban al repositorio.*
-
-
 El proyecto utiliza:
 
 - Elementos semánticos de HTML.
@@ -145,3 +134,42 @@ Durante el desarrollo aprendí a:
 
 ### Modo oscuro
 ![Rueda Nocturna en modo oscuro](capturas/imagen_modo_dark_escritorio%20(2).png)
+
+"--------------------------------------- Insert js ----------------------------------------"
+## Avance Rueda Libre con JS v0.1 — 15/12/2026
+
+### ¿Qué hice?
+
+Incorporé JavaScript al proyecto de Rueda Libre para empezar a desarrollar la lógica del cotizador de bicicletas, sin modificar el diseño de las páginas.
+
+Creé el archivo `js/main.js` y lo enlacé con las tres páginas utilizando el atributo `defer`, para que JavaScript se ejecute después de que el navegador termine de analizar el HTML.
+
+Declaré las nueve tarifas de alquiler utilizando constantes y realicé una cotización de ejemplo para dos bicicletas eléctricas por medio día, obteniendo un total de $140.000.
+
+Utilicé un template literal para mostrar la cotización y `console.table()` para mostrar las tarifas de una manera más organizada y legible.
+
+### ¿Cómo lo probé?
+
+Abrí el proyecto con Live Server y utilicé las herramientas de desarrollo del navegador. Desde Network comprobé que `main.js` respondiera con un estado HTTP 200 en las tres páginas.
+
+También ejecuté el archivo directamente con Node.js para comprobar los cálculos y la tabla de tarifas.
+
+Durante las pruebas encontré un error 404 relacionado con el favicon. Lo solucioné utilizando un recurso vacío para evitar que el navegador solicitara una imagen que no existía.
+
+### Evidencias
+
+#### Página de inicio
+
+![Comprobación de JavaScript en Inicio](capturas/js-v0.1/image_home_section.png)
+
+#### Tarifas y rutas
+
+![Comprobación de JavaScript en Tarifas](capturas/js-v0.1/image_price_and_waze.png)
+
+#### Reservas
+
+![Comprobación de JavaScript en Reservas](capturas/js-v0.1/image_reservations.png)
+
+#### Cotización y tabla de tarifas
+
+![Resultado en consola](capturas/js-v0.1/image_console.png)
